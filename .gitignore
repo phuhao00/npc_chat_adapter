@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+env/
+venv/
+ENV/
+
+# MLX & Hugging Face
+adapters/
+mlx_model/
+.huggingface/
+huggingface/
+models/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Logs and debug
+*.log
+.vscode/
